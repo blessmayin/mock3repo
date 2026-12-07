@@ -1,5 +1,7 @@
 name: cicd
-on: push
+on:
+  push:
+    paths: ['**.html']
 permissions:
   contents: read
   pages: write
